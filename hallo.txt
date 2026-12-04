@@ -1,4 +1,5 @@
-Hallo Git, schön dich zu sehen! Heute lerne ich Merge-Konflikte.
-Das ist meine erste Änderung auf GitHub!
+Hallo Git, schön dich zu sehen! 
+Heute lerne ich Merge-Konflikte.
+Diese Zeile habe ich auf meinem Computer geändert.
 Wichtige Änderung in main.
 Neue Zeile aus meinem Feature-Branch
