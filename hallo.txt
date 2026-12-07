@@ -6,3 +6,5 @@ Diese 1 Zeile habe ich auf GitHub geändert!
 
 Wichtige Änderung in main.
 Neue Zeile aus meinem Feature-Branch
+
+Kontakt: Max Mustermann
