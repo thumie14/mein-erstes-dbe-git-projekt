@@ -10,3 +10,8 @@ jobs:
         run: ls
       - name: Gruß ausgeben
         run: echo "Hallo, Welt! Mein erster Workflow läuft erfolgreich."
+  pruefung:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Datum anzeigen
+        run: Date 
