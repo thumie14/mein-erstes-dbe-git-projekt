@@ -1,0 +1,11 @@
+name: Hallo Pipeline
+on: push
+jobs:
+  hallo:
+    runs-on: ubuntu-latest
+      - name: Projekt herunterladen
+        uses: actions/checkout@v4
+      - name: Dateien anzeigen
+        run: ls
+      - name: Gruß ausgeben
+        run: echo "Hallo, Welt! Mein erster Workflow läuft erfolgreich."
