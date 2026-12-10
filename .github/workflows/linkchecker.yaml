@@ -7,7 +7,7 @@ jobs:
       - name: Projekt herunterladen
         uses: actions/checkout@v4
       - name: links prüfen
-        uses: lycheeverse/lychee-action@v2
+        uses: lycheeverse/lychee-action@v4
         with:
           args: --verbose --no-progress lesetipps.md
           fail: true
