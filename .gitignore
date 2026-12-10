@@ -4,3 +4,4 @@ daten/*
 
 # Sicherungskopien von Jupyter
 .ipynb_checkpoints/
+hallo.yaml
