@@ -1,4 +1,4 @@
-name: link-checker
+name: Link-Checker
 on: [push, pull_request]
 jobs:
   links:
@@ -6,7 +6,7 @@ jobs:
     steps:
       - name: Projekt herunterladen
         uses: actions/checkout@v4
-      - name: links prüfen
+      - name: Links pruefen
         uses: lycheeverse/lychee-action@v2
         with:
           args: --verbose --no-progress lesetipps.md

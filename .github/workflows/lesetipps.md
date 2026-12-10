@@ -1,4 +1,4 @@
-# Lesetipps zu GIT
+# Lesetipps zu Git
 
 - https://git-scm.com
 - https://docs.github.com/de
