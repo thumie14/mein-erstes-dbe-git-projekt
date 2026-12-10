@@ -1,0 +1,13 @@
+name: link-checker
+on: [push, pull_request]
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Projekt herunterladen
+        uses: actions/checkout@v4
+      - name: links prüfen
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress lesetipps.md
+          fail: true
